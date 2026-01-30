@@ -1,0 +1,308 @@
+
+registry=https://registry.npmjs.org
+@bas-dev:registry=https://common.repositories.cloud.sap/artifactory/api/npm/devx-npm-live/
+//common.repositories.cloud.sap/artifactory/api/npm/devx-npm-live/:_authToken=<REDACTED>
+//common.repositories.cloud.sap/artifactory/api/npm/devx-npm-live/:always-auth=true
+@sapdmz:registry=https://common.repositories.cloud.sap/artifactory/api/npm/build.releases.npm/
+//common.repositories.cloud.sap/artifactory/api/npm/build.releases.npm/:_authToken=<REDACTED>
+//common.repositories.cloud.sap/artifactory/api/npm/build.releases.npm/:always-auth=true
+@sap-buildcode:registry=https://common.repositories.cloud.sap/artifactory/api/npm/deploy.releases.npm/
+//common.repositories.cloud.sap/artifactory/api/npm/deploy.releases.npm/:_authToken=<REDACTED>
+//common.repositories.cloud.sap/artifactory/api/npm/deploy.releases.npm/:always-auth=true
+@adaptation-project:registry=https://registry.npmjs.org/
+@sap-lcnc:registry=https://common.repositories.cloud.sap/artifactory/api/npm/deploy.releases.npm/
+@ext-dptvsc-npm-vscode:registry=https://common.repositories.cloud.sap/artifactory/api/npm/deploy.releases.npm/
+@ext-dptvsc-npm-dev:registry=https://common.repositories.cloud.sap/artifactory/api/npm/deploy.releases.npm/
+@sap-ux-rel:registry=https://common.repositories.cloud.sap/artifactory/api/npm/deploy.milestones.npm/
+//common.repositories.cloud.sap/artifactory/api/npm/deploy.milestones.npm/:_authToken=<REDACTED>
+//common.repositories.cloud.sap/artifactory/api/npm/deploy.milestones.npm/:always-auth=true
+
+Total <npm configuration> time: 0.01 seconds
+pnpm add -g --prefer-offline --global-dir /managed-content/globals/pnpm --global-bin-dir /managed-content/globals/pnpm/bin --config.updateNotifier=false --loglevel=info --cache-dir /managed-content/pnpm/cache --store-dir /managed-content/pnpm/store --registry https://registry.npmjs.org @bas-dev/bas-cli@1.2.0 yo@4.3.1 @bas-dev/generator-extensibility-sub@1.0.20
+Total <install CLI modules> time: 0.00 seconds
+FW WARNING: cache manifest path: /managed-content/vscode/soft-links/manifest.json does not exist,
+         *.vsix cache will be disabled.
+VSCode cache - Excludes(skipped): 0
+VSCode cache - Includes: 42
+VSCode cache - hits: 0
+VSCode cache - misses: 42
+Total <install VSCode extension - cache> time: 0.02 seconds
+Progress: resolved 1, reused 0, downloaded 0, added 0
+Progress: resolved 3, reused 0, downloaded 0, added 0
+Signature validated GUN common.repositories.cloud.sap/api/npm/deploy.releases.npm/@bas-dev/cf-tools/- on attempt 0.
+Signature validated GUN common.repositories.cloud.sap/api/npm/deploy.releases.npm/@bas-dev/app-studio-toolkit/- on attempt 0.
+Signature validated GUN common.repositories.cloud.sap/api/npm/deploy.releases.npm/@bas-dev/npm-task-contributor/- on attempt 0.
+Progress: resolved 9, reused 0, downloaded 6, added 0
+Signature validated GUN common.repositories.cloud.sap/api/npm/deploy.releases.npm/@bas-dev/rest-client/- on attempt 0.
+Signature validated GUN common.repositories.cloud.sap/api/npm/deploy.releases.npm/@bas-dev/vscode-yaml/- on attempt 0.
+Signature validated GUN common.repositories.cloud.sap/api/npm/deploy.releases.npm/@bas-dev/vscode-wing-storyboard/- on attempt 0.
+Signature validated GUN common.repositories.cloud.sap/api/npm/deploy.releases.npm/@bas-dev/vscode-gerrit/- on attempt 0.
+Signature validated GUN common.repositories.cloud.sap/api/npm/deploy.releases.npm/@sapdmz/vscode-wing-ui5-run/- on attempt 0.
+Progress: resolved 35, reused 0, downloaded 24, added 0
+Signature validated GUN common.repositories.cloud.sap/api/npm/deploy.releases.npm/@bas-dev/git-lens/- on attempt 0.
+Signature validated GUN common.repositories.cloud.sap/api/npm/deploy.releases.npm/@bas-dev/vscode-bas-extensibility/- on attempt 0.
+Progress: resolved 126, reused 0, downloaded 115, added 0
+Signature validated GUN common.repositories.cloud.sap/api/npm/deploy.releases.npm/@bas-dev/vscode-bas-fiori-tools/- on attempt 0.
+Signature validated GUN common.repositories.cloud.sap/api/npm/deploy.milestones.npm/@sap-ux-rel/sap-ux-service-modeler-extension/- on attempt 0.
+Signature validated GUN common.repositories.cloud.sap/api/npm/deploy.releases.npm/@bas-dev/expose-router-ports/- on attempt 0.
+Signature validated GUN common.repositories.cloud.sap/api/npm/deploy.releases.npm/@bas-dev/vscode-mta-editor/- on attempt 0.
+Signature validated GUN common.repositories.cloud.sap/api/npm/deploy.releases.npm/@bas-dev/fs-usage-popup/- on attempt 0.
+Signature validated GUN common.repositories.cloud.sap/api/npm/deploy.releases.npm/@bas-dev/app-studio-toolkit-themes/- on attempt 0.
+Signature validated GUN common.repositories.cloud.sap/api/npm/deploy.milestones.npm/@sap-ux-rel/sap-ux-application-modeler-extension/- on attempt 0.
+Progress: resolved 311, reused 0, downloaded 282, added 0
+Signature validated GUN common.repositories.cloud.sap/api/npm/deploy.releases.npm/@ext-dptvsc-npm-vscode/lcap-task-contrib/- on attempt 0.
+Signature validated GUN common.repositories.cloud.sap/api/npm/deploy.releases.npm/@sap-lcnc/guided-development/- on attempt 0.
+Signature validated GUN common.repositories.cloud.sap/api/npm/deploy.releases.npm/@sap-lcnc/csdl-modeler/- on attempt 0.
+Signature validated GUN common.repositories.cloud.sap/api/npm/deploy.releases.npm/@bas-dev/vscode-w5g/- on attempt 0.
+Signature validated GUN common.repositories.cloud.sap/api/npm/deploy.releases.npm/@sap-lcnc/simplified-git/- on attempt 0.
+Signature validated GUN common.repositories.cloud.sap/api/npm/deploy.releases.npm/@sap-lcnc/dpt-guided-development-kit/- on attempt 0.
+Signature validated GUN common.repositories.cloud.sap/api/npm/deploy.releases.npm/@sap-lcnc/run-config/- on attempt 0.
+Signature validated GUN common.repositories.cloud.sap/api/npm/deploy.releases.npm/@bas-dev/guided-answers/- on attempt 0.
+Signature validated GUN common.repositories.cloud.sap/api/npm/deploy.releases.npm/@bas-dev/task-explorer/- on attempt 0.
+Signature validated GUN common.repositories.cloud.sap/api/npm/deploy.releases.npm/@bas-dev/deps-validation/- on attempt 0.
+Signature validated GUN common.repositories.cloud.sap/api/npm/deploy.releases.npm/@bas-dev/xml-tools/- on attempt 0.
+Signature validated GUN common.repositories.cloud.sap/api/npm/deploy.releases.npm/@bas-dev/welcome-screen/- on attempt 0.
+Signature validated GUN common.repositories.cloud.sap/api/npm/deploy.releases.npm/@bas-dev/vscode-wing-service-center/- on attempt 0.
+Signature validated GUN common.repositories.cloud.sap/api/npm/deploy.releases.npm/@bas-dev/yeoman-ui/- on attempt 0.
+Signature validated GUN common.repositories.cloud.sap/api/npm/deploy.releases.npm/@bas-dev/code-snippet/- on attempt 0.
+Signature validated GUN common.repositories.cloud.sap/api/npm/deploy.releases.npm/@bas-dev/deps-upgrade-tool/- on attempt 0.
+Signature validated GUN common.repositories.cloud.sap/api/npm/deploy.releases.npm/@ext-dptvsc-npm-vscode/cicd-extension/- on attempt 0.
+Signature validated GUN common.repositories.cloud.sap/api/npm/deploy.releases.npm/@bas-dev/quick-access/- on attempt 0.
+Signature validated GUN common.repositories.cloud.sap/api/npm/deploy.releases.npm/@bas-dev/git-history/- on attempt 0.
+Signature validated GUN common.repositories.cloud.sap/api/npm/deploy.releases.npm/@sap-buildcode/joule/- on attempt 0.
+Progress: resolved 437, reused 0, downloaded 405, added 0
+Signature validated GUN common.repositories.cloud.sap/api/npm/deploy.milestones.npm/@sap-ux-rel/sap-ux-annotation-modeler-extension/- on attempt 0.
+Signature validated GUN common.repositories.cloud.sap/api/npm/deploy.milestones.npm/@sap-ux-rel/sap-ux-help-extension/- on attempt 0.
+Progress: resolved 615, reused 0, downloaded 569, added 0
+Progress: resolved 670, reused 0, downloaded 670, added 0
+Progress: resolved 674, reused 0, downloaded 674, added 0
+Progress: resolved 675, reused 0, downloaded 674, added 0
+ WARN  17 deprecated subdependencies found: @npmcli/move-file@1.1.2, @npmcli/move-file@2.0.1, are-we-there-yet@1.1.7, are-we-there-yet@2.0.0, are-we-there-yet@3.0.1, debuglog@1.0.1, gauge@1.2.7, gauge@3.0.2, gauge@4.0.4, glob@7.2.3, glob@8.1.0, inflight@1.0.6, npmlog@2.0.4, npmlog@5.0.1, npmlog@6.0.2, readdir-scoped-modules@1.1.0, rimraf@3.0.2
+Packages: +675
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Progress: resolved 675, reused 0, downloaded 675, added 675, done
+.../core-js@3.38.0/node_modules/core-js postinstall$ node -e "try{require('./postinstall')}catch(e){}"
+.../node_modules/spawn-sync postinstall$ node postinstall
+.../core-js@3.38.0/node_modules/core-js postinstall: Thank you for using core-js ( https://github.com/zloirock/core-js ) for polyfilling JavaScript standard library!
+.../core-js@3.38.0/node_modules/core-js postinstall: The project needs your help! Please consider supporting core-js:
+.../core-js@3.38.0/node_modules/core-js postinstall: > https://opencollective.com/core-js 
+.../core-js@3.38.0/node_modules/core-js postinstall: > https://patreon.com/zloirock 
+.../core-js@3.38.0/node_modules/core-js postinstall: > https://boosty.to/zloirock 
+.../core-js@3.38.0/node_modules/core-js postinstall: > bitcoin: bc1qlea7544qtsmj2rayg0lthvza9fau63ux0fstcz 
+.../core-js@3.38.0/node_modules/core-js postinstall: I highly recommend reading this: https://github.com/zloirock/core-js/blob/master/docs/2023-02-14-so-whats-next.md 
+.../core-js@3.38.0/node_modules/core-js postinstall: Done
+.../node_modules/spawn-sync postinstall: Done
+.../node_modules/yo postinstall$ yodoctor
+.../node_modules/yo postinstall: Yeoman Doctor
+.../node_modules/yo postinstall: Running sanity checks on your system
+.../node_modules/yo postinstall: ✔ No .bowerrc file in home directory
+.../node_modules/yo postinstall: ✔ Global configuration file is valid
+.../node_modules/yo postinstall: ✖ NODE_PATH matches the npm root
+.../node_modules/yo postinstall: Unable to find the npm root, something went wrong.
+.../node_modules/yo postinstall: Try to execute npm -g root --silent on your command-line
+.../node_modules/yo postinstall: ✔ No .yo-rc.json file in home directory
+.../node_modules/yo postinstall: ✔ Node.js version
+.../node_modules/yo postinstall: ✔ npm version
+.../node_modules/yo postinstall: ✖ yo version
+.../node_modules/yo postinstall: Your yo version is outdated.
+.../node_modules/yo postinstall: Upgrade to the latest version by running:
+.../node_modules/yo postinstall: npm install -g yo@latest
+.../node_modules/yo postinstall: Found potential issues on your machine :(
+.../node_modules/yo postinstall: Done
+Total <install VSCode extension - download> time: 21.38 seconds
+Total <install VSCode extensions - total> time: 21.41 seconds
+ WARN  @bas-dev/generator-extensibility-sub has no binaries
+
+/managed-content/globals/pnpm/5:
++ @bas-dev/bas-cli 1.2.0
++ @bas-dev/generator-extensibility-sub 1.0.20 (1.0.21 is available)
++ yo 4.3.1 (5.0.0 is available)
+
+Done in 21.5s
+Total <install global npm modules> time: 21.59 seconds
+pnpm add -g --prefer-offline --global-dir /managed-content/globals/pnpm --global-bin-dir /managed-content/globals/pnpm/bin --config.updateNotifier=false --loglevel=info --cache-dir /managed-content/pnpm/cache --store-dir /managed-content/pnpm/store --registry https://registry.npmjs.org @bas-dev/generator-routing-config@1.3.6 @bas-dev/generator-basic-multitarget-application@1.1.8-20230619082239 @sap/adp-abap@1.1.61 @sap/adp-cf@1.1.61 @sap/adp-common@1.1.61 @sap/adp-cli@1.1.61 @sap/generator-adaptation-project@1.1.61 @ext-dptvsc-npm-dev/generator-cicd@1.25.0-1 @sap/generator-fiori@1.14.3
+Progress: resolved 0, reused 1, downloaded 0, added 0
+Progress: resolved 514, reused 490, downloaded 14, added 0
+Progress: resolved 582, reused 493, downloaded 75, added 0
+Progress: resolved 782, reused 586, downloaded 179, added 0
+Progress: resolved 929, reused 656, downloaded 250, added 0
+Progress: resolved 1088, reused 675, downloaded 392, added 0
+Progress: resolved 1089, reused 675, downloaded 414, added 0
+ WARN  26 deprecated subdependencies found: @npmcli/move-file@1.1.2, @npmcli/move-file@2.0.1, are-we-there-yet@1.1.7, are-we-there-yet@2.0.0, are-we-there-yet@3.0.1, date-format@2.1.0, debuglog@1.0.1, gauge@1.2.7, gauge@3.0.2, gauge@4.0.4, glob@7.2.3, glob@8.1.0, inflight@1.0.6, npmlog@2.0.4, npmlog@5.0.1, npmlog@6.0.2, querystring@0.2.0, read-package-json@6.0.4, readdir-scoped-modules@1.1.0, resolve-url@0.2.1, rimraf@2.7.1, rimraf@3.0.2, source-map-resolve@0.5.3, source-map-url@0.4.1, streamroller@2.2.3, urix@0.1.0
+Packages: +455 -1
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++-
+Progress: resolved 1128, reused 675, downloaded 453, added 333
+Progress: resolved 1128, reused 675, downloaded 453, added 455, done
+.pnpm/ejs@2.7.4/node_modules/ejs postinstall$ node ./postinstall.js
+.pnpm/keytar@7.9.0/node_modules/keytar install$ prebuild-install || npm run build
+.../node_modules/yo postinstall$ yodoctor
+.pnpm/ejs@2.7.4/node_modules/ejs postinstall: Thank you for installing [35mEJS[0m: built with the [32mJake[0m JavaScript build tool ([32mhttps://jakejs.com/[0m)
+.pnpm/ejs@2.7.4/node_modules/ejs postinstall: Done
+.pnpm/keytar@7.9.0/node_modules/keytar install: prebuild-install info begin Prebuild-install version 7.1.2
+.pnpm/keytar@7.9.0/node_modules/keytar install: prebuild-install info looking for local prebuild @ prebuilds/keytar-v7.9.0-napi-v3-linux-x64.tar.gz
+.pnpm/keytar@7.9.0/node_modules/keytar install: prebuild-install info looking for cached prebuild @ /home/user/.npm/_prebuilds/9f1400-keytar-v7.9.0-napi-v3-linux-x64.tar.gz
+.pnpm/keytar@7.9.0/node_modules/keytar install: prebuild-install http request GET https://github.com/atom/node-keytar/releases/download/v7.9.0/keytar-v7.9.0-napi-v3-linux-x64.tar.gz
+.../node_modules/yo postinstall: Yeoman Doctor
+.../node_modules/yo postinstall: Running sanity checks on your system
+.../node_modules/yo postinstall: ✔ No .bowerrc file in home directory
+.../node_modules/yo postinstall: ✔ Global configuration file is valid
+.../node_modules/yo postinstall: ✖ NODE_PATH matches the npm root
+.../node_modules/yo postinstall: Unable to find the npm root, something went wrong.
+.../node_modules/yo postinstall: Try to execute npm -g root --silent on your command-line
+.../node_modules/yo postinstall: ✔ No .yo-rc.json file in home directory
+.../node_modules/yo postinstall: ✔ Node.js version
+.../node_modules/yo postinstall: ✔ npm version
+.../node_modules/yo postinstall: ✖ yo version
+.../node_modules/yo postinstall: Your yo version is outdated.
+.../node_modules/yo postinstall: Upgrade to the latest version by running:
+.../node_modules/yo postinstall: npm install -g yo@latest
+.../node_modules/yo postinstall: Found potential issues on your machine :(
+.../node_modules/yo postinstall: Done
+.pnpm/keytar@7.9.0/node_modules/keytar install: prebuild-install http 200 https://github.com/atom/node-keytar/releases/download/v7.9.0/keytar-v7.9.0-napi-v3-linux-x64.tar.gz
+.pnpm/keytar@7.9.0/node_modules/keytar install: prebuild-install info downloading to @ /home/user/.npm/_prebuilds/9f1400-keytar-v7.9.0-napi-v3-linux-x64.tar.gz.1487-0846fe949f056.tmp
+.pnpm/keytar@7.9.0/node_modules/keytar install: prebuild-install info renaming to @ /home/user/.npm/_prebuilds/9f1400-keytar-v7.9.0-napi-v3-linux-x64.tar.gz
+.pnpm/keytar@7.9.0/node_modules/keytar install: prebuild-install info unpacking @ /home/user/.npm/_prebuilds/9f1400-keytar-v7.9.0-napi-v3-linux-x64.tar.gz
+.pnpm/keytar@7.9.0/node_modules/keytar install: prebuild-install info unpack resolved to /managed-content/globals/pnpm/5/.pnpm/keytar@7.9.0/node_modules/keytar/build/Release/keytar.node
+.pnpm/keytar@7.9.0/node_modules/keytar install: prebuild-install info install Successfully installed prebuilt binary!
+.pnpm/keytar@7.9.0/node_modules/keytar install: Done
+ WARN  @bas-dev/generator-routing-config has no binaries
+ WARN  @bas-dev/generator-basic-multitarget-application has no binaries
+ WARN  @sap/adp-abap has no binaries
+ WARN  @sap/adp-cf has no binaries
+ WARN  @sap/adp-common has no binaries
+ WARN  @sap/generator-adaptation-project has no binaries
+ WARN  @ext-dptvsc-npm-dev/generator-cicd has no binaries
+ WARN  @sap/generator-fiori has no binaries
+
+/managed-content/globals/pnpm/5:
++ @bas-dev/generator-basic-multitarget-application 1.1.8-20230619082239
++ @bas-dev/generator-routing-config 1.3.6 (1.3.7 is available)
++ @ext-dptvsc-npm-dev/generator-cicd 1.25.0-1 (1.31.0-1 is available)
++ @sap/adp-abap 1.1.61
++ @sap/adp-cf 1.1.61
++ @sap/adp-cli 1.1.61
++ @sap/adp-common 1.1.61
++ @sap/generator-adaptation-project 1.1.61
++ @sap/generator-fiori 1.14.3
+
+Done in 9.3s
+Total <install generators> time: 9.42 seconds
+Installation summary of Yeoman generators, global npm packages, VS Code extensions, and CLIs:
+Installation summary of the "basic-tools/basic-tools" extension:
+    The @bas-dev/npm-task-contributor VS Code extension was installed successfully.
+    The @bas-dev/npm-task-contributor VS Code extension signature was validated successfully.
+    The @bas-dev/vscode-gerrit VS Code extension was installed successfully.
+    The @bas-dev/vscode-gerrit VS Code extension signature was validated successfully.
+    The @bas-dev/rest-client VS Code extension was installed successfully.
+    The @bas-dev/rest-client VS Code extension signature was validated successfully.
+    The @bas-dev/cf-tools VS Code extension was installed successfully.
+    The @bas-dev/cf-tools VS Code extension signature was validated successfully.
+    The @bas-dev/fs-usage-popup VS Code extension was installed successfully.
+    The @bas-dev/fs-usage-popup VS Code extension signature was validated successfully.
+    The @bas-dev/app-studio-toolkit-themes VS Code extension was installed successfully.
+    The @bas-dev/app-studio-toolkit-themes VS Code extension signature was validated successfully.
+    The @bas-dev/expose-router-ports VS Code extension was installed successfully.
+    The @bas-dev/expose-router-ports VS Code extension signature was validated successfully.
+    The @bas-dev/git-lens VS Code extension was installed successfully.
+    The @bas-dev/git-lens VS Code extension signature was validated successfully.
+    The @bas-dev/welcome-screen VS Code extension was installed successfully.
+    The @bas-dev/welcome-screen VS Code extension signature was validated successfully.
+    The @bas-dev/guided-answers VS Code extension was installed successfully.
+    The @bas-dev/guided-answers VS Code extension signature was validated successfully.
+    The @bas-dev/xml-tools VS Code extension was installed successfully.
+    The @bas-dev/xml-tools VS Code extension signature was validated successfully.
+    The @bas-dev/deps-upgrade-tool VS Code extension was installed successfully.
+    The @bas-dev/deps-upgrade-tool VS Code extension signature was validated successfully.
+    The @bas-dev/deps-validation VS Code extension was installed successfully.
+    The @bas-dev/deps-validation VS Code extension signature was validated successfully.
+    The @bas-dev/git-history VS Code extension was installed successfully.
+    The @bas-dev/git-history VS Code extension signature was validated successfully.
+    The @bas-dev/quick-access VS Code extension was installed successfully.
+    The @bas-dev/quick-access VS Code extension signature was validated successfully.
+    The @bas-dev/vscode-yaml VS Code extension was installed successfully.
+    The @bas-dev/vscode-yaml VS Code extension signature was validated successfully.
+    The @bas-dev/app-studio-toolkit VS Code extension was installed successfully.
+    The @bas-dev/app-studio-toolkit VS Code extension signature was validated successfully.
+    The @bas-dev/task-explorer VS Code extension was installed successfully.
+    The @bas-dev/task-explorer VS Code extension signature was validated successfully.
+    The @bas-dev/code-snippet VS Code extension was installed successfully.
+    The @bas-dev/code-snippet VS Code extension signature was validated successfully.
+    The @bas-dev/yeoman-ui VS Code extension was installed successfully.
+    The @bas-dev/yeoman-ui VS Code extension signature was validated successfully.
+    The @bas-dev/bas-cli node module was installed successfully.
+    The yo node module was installed successfully.
+Installation summary of the " html5-runner/html5-runner" extension:
+    The @sapdmz/vscode-wing-ui5-run VS Code extension was installed successfully.
+    The @sapdmz/vscode-wing-ui5-run VS Code extension signature was validated successfully.
+Installation summary of the "fiori-tools/fiori-tools" extension:
+    The @bas-dev/vscode-bas-fiori-tools VS Code extension was installed successfully.
+    The @bas-dev/vscode-bas-fiori-tools VS Code extension signature was validated successfully.
+    The @bas-dev/generator-routing-config node module was installed successfully.
+Installation summary of the "w5g-wing/w5g-wing" extension:
+    The @bas-dev/vscode-bas-extensibility VS Code extension was installed successfully.
+    The @bas-dev/vscode-bas-extensibility VS Code extension signature was validated successfully.
+    The @bas-dev/vscode-w5g VS Code extension was installed successfully.
+    The @bas-dev/vscode-w5g VS Code extension signature was validated successfully.
+    The @bas-dev/generator-extensibility-sub node module was installed successfully.
+Installation summary of the "storyboard/storyboard" extension:
+    The @bas-dev/vscode-wing-storyboard VS Code extension was installed successfully.
+    The @bas-dev/vscode-wing-storyboard VS Code extension signature was validated successfully.
+Installation summary of the "mta-tools/mta-tools" extension:
+    The @bas-dev/vscode-mta-editor VS Code extension was installed successfully.
+    The @bas-dev/vscode-mta-editor VS Code extension signature was validated successfully.
+    The @sap_oss/vscode-mta-tools VS Code extension was installed successfully.
+    The @bas-dev/generator-basic-multitarget-application node module was installed successfully.
+Installation summary of the "ext-mckbj/development-productivity-tools" extension (created by "SAP(MOB-MDE-MDK)"):
+    The @ext-dptvsc-npm-vscode/lcap-task-contrib VS Code extension was installed successfully.
+    The @ext-dptvsc-npm-vscode/lcap-task-contrib VS Code extension signature was validated successfully.
+    The @sap-lcnc/simplified-git VS Code extension was installed successfully.
+    The @sap-lcnc/simplified-git VS Code extension signature was validated successfully.
+    The @ext-dptvsc-npm-vscode/cicd-extension VS Code extension was installed successfully.
+    The @ext-dptvsc-npm-vscode/cicd-extension VS Code extension signature was validated successfully.
+    The @sap-lcnc/csdl-modeler VS Code extension was installed successfully.
+    The @sap-lcnc/csdl-modeler VS Code extension signature was validated successfully.
+    The @sap-lcnc/dpt-guided-development-kit VS Code extension was installed successfully.
+    The @sap-lcnc/dpt-guided-development-kit VS Code extension signature was validated successfully.
+    The @sap-lcnc/guided-development VS Code extension was installed successfully.
+    The @sap-lcnc/guided-development VS Code extension signature was validated successfully.
+    The @sap-lcnc/run-config VS Code extension was installed successfully.
+    The @sap-lcnc/run-config VS Code extension signature was validated successfully.
+    The @ext-dptvsc-npm-dev/generator-cicd node module was installed successfully.
+Installation summary of the "vscode-service-center/vscode-service-center" extension:
+    The @bas-dev/vscode-wing-service-center VS Code extension was installed successfully.
+    The @bas-dev/vscode-wing-service-center VS Code extension signature was validated successfully.
+Installation summary of the "joule/joule" extension:
+    The @sap-buildcode/joule VS Code extension was installed successfully.
+    The @sap-buildcode/joule VS Code extension signature was validated successfully.
+Installation summary of the "ext-sap-ux/sap-ux-all-extensions" extension (created by "SAP(CA-UX-IDE)"):
+    The @ui5-language-assistant/vscode-ui5-language-assistant-bas-ext VS Code extension was installed successfully.
+    The @sap-ux-rel/sap-ux-annotation-modeler-extension VS Code extension was installed successfully.
+    The @sap-ux-rel/sap-ux-annotation-modeler-extension VS Code extension signature was validated successfully.
+    The @sap-ux-rel/sap-ux-application-modeler-extension VS Code extension was installed successfully.
+    The @sap-ux-rel/sap-ux-application-modeler-extension VS Code extension signature was validated successfully.
+    The @sap-ux-rel/sap-ux-service-modeler-extension VS Code extension was installed successfully.
+    The @sap-ux-rel/sap-ux-service-modeler-extension VS Code extension signature was validated successfully.
+    The @sap-ux-rel/sap-ux-help-extension VS Code extension was installed successfully.
+    The @sap-ux-rel/sap-ux-help-extension VS Code extension signature was validated successfully.
+    The @sap/generator-fiori node module was installed successfully.
+Installation summary of the "ext-adaptation-project/adaptation-project" extension (created by "SAP(CA-UI5-FL-ADP-BAS)"):
+    The @sap/adp-ve-bas-ext VS Code extension was installed successfully.
+    The @sap/adp-ve-bas-ext VS Code extension signature was validated successfully.
+    The @sap/adp-abap node module was installed successfully.
+    The @sap/adp-cf node module was installed successfully.
+    The @sap/adp-common node module was installed successfully.
+    The @sap/adp-cli node module was installed successfully.
+    The @sap/generator-adaptation-project node module was installed successfully.
+Finished installing App Studio simple extensions components!
+Total install time: 31335 milliseconds
+
+
+START INSTALLATION OF NON SAP EXTENSIONS
+
+registry=https://registry.npmjs.org
+
+Total <npm configuration> time: 0.00 seconds
+Total <install CLI modules> time: 0.00 seconds
+Total <install global npm modules> time: 0.00 seconds
+Total <download *.vsix> time: 0.01 seconds
+Total <install generators> time: 0.00 seconds

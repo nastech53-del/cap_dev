@@ -1,0 +1,22 @@
+{
+  "cds": {
+    "provides": {
+      "EmployeeService": {
+        "endpoints": {
+          "odata": "/odata/v4/employee"
+        },
+        "server": 37022
+      }
+    },
+    "servers": {
+      "32646": {
+        "root": "file:///home/user/projects/employee-app",
+        "url": "http://localhost:4005"
+      },
+      "37022": {
+        "root": "file:///home/user/projects/employee-app",
+        "url": "http://localhost:36501"
+      }
+    }
+  }
+}

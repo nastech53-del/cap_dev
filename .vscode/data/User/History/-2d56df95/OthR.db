@@ -1,0 +1,26 @@
+namespace my.capproject;
+
+entity Products {
+  key ID       : UUID;
+  name         : String(100);
+  description  : String(500);
+  price        : Decimal(10,2);
+  stock        : Integer;
+  createdAt    : Timestamp;
+}
+
+entity Orders {
+  key ID       : UUID;
+  orderDate    : Date;
+  customer     : String(100);
+  total        : Decimal(12,2);
+  items        : Composition of many OrderItems on items.order = $self;
+}
+
+entity OrderItems {
+  key ID       : UUID;
+  order        : Association to Orders;
+  product      : Association to Products;
+  quantity     : Integer;
+  unitPrice    : Decimal(10,2);
+}

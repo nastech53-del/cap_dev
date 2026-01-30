@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# asdf-plugin: maven 3.8.8
+# asdf-plugin: maven 3.8.9
+exec /home/user/.asdf/bin/asdf exec "mvn" "$@" # asdf_allow: ' asdf '

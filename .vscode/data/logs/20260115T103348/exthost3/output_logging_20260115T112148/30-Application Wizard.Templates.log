@@ -1,0 +1,38 @@
+          [2026-01-15 11:43:22] ERROR: An error has occurred, please restart the generator. : TypeError: Cannot read properties of undefined (reading 'supportedODataVersion')
+An error has occurred, please restart the generator. : TypeError: Cannot read properties of undefined (reading 'supportedODataVersion')
+          An error occured while running @sap/fiori:fiori-app-sub-gen#prompting
+          [2026-01-15 11:43:22] FATAL: An error occurred writing application files. : TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string. Received undefined
+An error has occurred, please restart the generator. : TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string. Received undefined
+          An error occured while running @sap/fiori:fiori-app-sub-gen#writing
+   create ../../../home/user/projects/project1/project1/webapp/Component.js
+   create ../../../home/user/projects/project1/project1/webapp/index.html
+   create ../../../home/user/projects/project1/project1/webapp/manifest.json
+   create ../../../home/user/projects/project1/project1/webapp/i18n/i18n.properties
+   create ../../../home/user/projects/project1/project1/.gitignore
+   create ../../../home/user/projects/project1/project1/package.json
+   create ../../../home/user/projects/project1/project1/ui5-local.yaml
+   create ../../../home/user/projects/project1/project1/ui5.yaml
+   create ../../../home/user/projects/project1/project1/webapp/model/models.js
+   create ../../../home/user/projects/project1/project1/webapp/controller/App.controller.js
+   create ../../../home/user/projects/project1/project1/webapp/css/style.css
+   create ../../../home/user/projects/project1/project1/webapp/view/App.view.xml
+   create ../../../home/user/projects/project1/project1/webapp/view/XML.view.xml
+   create ../../../home/user/projects/project1/project1/webapp/controller/XML.controller.js
+   create ../../../home/user/projects/project1/project1/webapp/test/integration/AllJourneys.js
+   create ../../../home/user/projects/project1/project1/webapp/test/integration/NavigationJourney.js
+   create ../../../home/user/projects/project1/project1/webapp/test/integration/arrangements/Startup.js
+   create ../../../home/user/projects/project1/project1/webapp/test/integration/opaTests.qunit.html
+   create ../../../home/user/projects/project1/project1/webapp/test/integration/opaTests.qunit.js
+   create ../../../home/user/projects/project1/project1/webapp/test/integration/pages/App.js
+   create ../../../home/user/projects/project1/project1/webapp/test/integration/pages/XML.js
+   create ../../../home/user/projects/project1/project1/webapp/test/unit/AllTests.js
+   create ../../../home/user/projects/project1/project1/webapp/test/unit/controller/XML.controller.js
+   create ../../../home/user/projects/project1/project1/webapp/test/unit/unitTests.qunit.html
+   create ../../../home/user/projects/project1/project1/webapp/test/unit/unitTests.qunit.js
+   create ../../../home/user/projects/project1/project1/webapp/test/testsuite.qunit.js
+   create ../../../home/user/projects/project1/project1/webapp/test/testsuite.qunit.html
+   create ../../../home/user/projects/project1/project1/README.md
+   create ../../../home/user/projects/project1/project1/.appGenInfo.json
+          
+No change to package.json was detected. No package manager install will be executed.
+    force ../../../home/user/projects/project1/.vscode/launch.json

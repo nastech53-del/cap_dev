@@ -1,0 +1,97 @@
+<mvc:View
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core"
+    controllerName="zlearn.manageremplist.controller.App"
+    displayBlock="true">
+    
+    <Page 
+        id="mainPage"
+        title="{i18n>appTitle}"
+        showFooter="true">
+        
+        <!-- Top Section: Manager Selection -->
+        <headerContent>
+            <Label text="{i18n>managerLabel}" class="sapUiSmallMarginEnd"/>
+            <Select
+                id="managerSelect"
+                items="{main>/managers}"
+                selectedKey="{view>/selectedManagerId}"
+                change="onManagerChange"
+                width="250px">
+                <core:Item key="{main>managerId}" text="{main>name}"/>
+            </Select>
+        </headerContent>
+        
+        <!-- Main Content: Employee Table -->
+        <content>
+            <Table
+                id="employeeTable"
+                items="{view>/filteredEmployees}"
+                growing="true"
+                growingThreshold="10"
+                alternateRowColors="true"
+                sticky="ColumnHeaders">
+                
+                <headerToolbar>
+                    <OverflowToolbar>
+                        <Title text="{i18n>employeeTableTitle}"/>
+                        <ToolbarSpacer/>
+                        <Text text="{= ${view>/filteredEmployees}.length } {i18n>employees}"/>
+                    </OverflowToolbar>
+                </headerToolbar>
+                
+                <columns>
+                    <Column width="10%">
+                        <Text text="{i18n>colEmployeeId}"/>
+                    </Column>
+                    <Column width="30%">
+                        <Text text="{i18n>colName}"/>
+                    </Column>
+                    <Column width="20%">
+                        <Text text="{i18n>colDate}"/>
+                    </Column>
+                    <Column width="40%">
+                        <Text text="{i18n>colWorkSchedule}"/>
+                    </Column>
+                </columns>
+                
+                <items>
+                    <ColumnListItem>
+                        <cells>
+                            <Text text="{view>employeeId}"/>
+                            <Text text="{view>name}"/>
+                            <Text text="{view>date}"/>
+                            <Input 
+                                value="{view>workSchedule}" 
+                                placeholder="{i18n>workSchedulePlaceholder}"
+                                width="100%"/>
+                        </cells>
+                    </ColumnListItem>
+                </items>
+                
+            </Table>
+        </content>
+        
+        <!-- Footer: Save and Reset Buttons -->
+        <footer>
+            <OverflowToolbar>
+                <ToolbarSpacer/>
+                <Button
+                    id="resetButton"
+                    text="{i18n>resetButton}"
+                    type="Emphasized"
+                    icon="sap-icon://reset"
+                    press="onReset"/>
+                <Button
+                    id="saveButton"
+                    text="{i18n>saveButton}"
+                    type="Accept"
+                    icon="sap-icon://save"
+                    press="onSave"/>
+            </OverflowToolbar>
+        </footer>
+        
+    </Page>
+    
+</mvc:View>

@@ -1,0 +1,6 @@
+{
+  "label": "vscode-wing-storyboard",
+  "level": "error",
+  "message": "cfGetTarget: No API endpoint set. Use 'cf login' or 'cf api' to target an endpoint.\n",
+  "time": "2026-01-29T20:51:34.773Z"
+}

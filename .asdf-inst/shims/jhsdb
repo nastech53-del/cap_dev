@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# asdf-plugin: java sapmachine-17.0.7
+# asdf-plugin: java sapmachine-21.0.2
+exec /home/user/.asdf/bin/asdf exec "jhsdb" "$@" # asdf_allow: ' asdf '

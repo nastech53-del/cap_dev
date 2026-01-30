@@ -1,0 +1,19 @@
+{
+  "label": "Application Wizard.AbstractWebviewPanel.@sap/fiori:app.@sap/generator-fiori",
+  "level": "error",
+  "message": "The selected destination references an instance that is not available. Please check your destination configuration and try again.",
+  "time": "2024-06-03T09:43:03.663Z"
+}
+{
+  "label": "Application Wizard.AbstractWebviewPanel.@sap/fiori:app.@sap/generator-fiori",
+  "level": "error",
+  "message": "An error has occurred, please restart the generator : Request timed out",
+  "time": "2024-06-03T10:39:30.370Z"
+}
+{
+  "label": "Application Wizard.AbstractWebviewPanel",
+  "level": "error",
+  "message": "@sap/fiori:app generator failed - env.on(error) Cannot read properties of undefined (reading 'version')",
+  "stack": "TypeError: env.on(error) Cannot read properties of undefined (reading 'version')\n\tat default_1._applyDefaults (/managed-content/globals/pnpm/5/.pnpm/@sap+generator-fiori@1.13.5/node_modules/@sap/generator-fiori/generators/app-gen-shared/index.js:1:676608)\n\tat default_1.writing (/managed-content/globals/pnpm/5/.pnpm/@sap+generator-fiori@1.13.5/node_modules/@sap/generator-fiori/generators/app-gen-shared/index.js:1:673323)\n\tat Object.<anonymous> (/managed-content/globals/pnpm/5/.pnpm/@sap+generator-fiori@1.13.5/node_modules/@sap/generator-fiori/generators/commonlibs/index.js:2:5420103)\n\tat /managed-content/globals/pnpm/5/.pnpm/@sap+generator-fiori@1.13.5/node_modules/@sap/generator-fiori/generators/commonlibs/index.js:2:4662366\n\tat new Promise (<anonymous>)\n\tat /managed-content/globals/pnpm/5/.pnpm/@sap+generator-fiori@1.13.5/node_modules/@sap/generator-fiori/generators/commonlibs/index.js:2:4662126\n\tat /managed-content/globals/pnpm/5/.pnpm/@sap+generator-fiori@1.13.5/node_modules/@sap/generator-fiori/generators/commonlibs/index.js:2:5420116\n\tat new Promise (<anonymous>)\n\tat default_1.executeTask (/managed-content/globals/pnpm/5/.pnpm/@sap+generator-fiori@1.13.5/node_modules/@sap/generator-fiori/generators/commonlibs/index.js:2:5419673)\n\tat p.add.once (/managed-content/globals/pnpm/5/.pnpm/@sap+generator-fiori@1.13.5/node_modules/@sap/generator-fiori/generators/commonlibs/index.js:2:5419549)\n\tat Immediate.<anonymous> (/extbin/local/openvscode-server/extensions/yeoman-ui-1.16.3/dist/extension.js:2:2984652)\n\tat process.processImmediate (node:internal/timers:476:21)",
+  "time": "2024-06-03T10:39:30.406Z"
+}

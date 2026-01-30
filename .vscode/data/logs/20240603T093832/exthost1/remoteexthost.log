@@ -1,0 +1,16 @@
+2024-06-03 09:38:45.431 [error] Error: EEXIST: file already exists, open '/home/user/.vscode/data/User/workspaceStorage/12cfce6a/vscode.lock'
+2024-06-03 10:39:02.460 [error] Request timed out
+2024-06-03 10:39:30.437 [error] TypeError: env.on(error) Cannot read properties of undefined (reading 'version')
+	at default_1._applyDefaults (/managed-content/globals/pnpm/5/.pnpm/@sap+generator-fiori@1.13.5/node_modules/@sap/generator-fiori/generators/app-gen-shared/index.js:1:676608)
+	at default_1.writing (/managed-content/globals/pnpm/5/.pnpm/@sap+generator-fiori@1.13.5/node_modules/@sap/generator-fiori/generators/app-gen-shared/index.js:1:673323)
+	at Object.<anonymous> (/managed-content/globals/pnpm/5/.pnpm/@sap+generator-fiori@1.13.5/node_modules/@sap/generator-fiori/generators/commonlibs/index.js:2:5420103)
+	at /managed-content/globals/pnpm/5/.pnpm/@sap+generator-fiori@1.13.5/node_modules/@sap/generator-fiori/generators/commonlibs/index.js:2:4662366
+	at new Promise (<anonymous>)
+	at /managed-content/globals/pnpm/5/.pnpm/@sap+generator-fiori@1.13.5/node_modules/@sap/generator-fiori/generators/commonlibs/index.js:2:4662126
+	at /managed-content/globals/pnpm/5/.pnpm/@sap+generator-fiori@1.13.5/node_modules/@sap/generator-fiori/generators/commonlibs/index.js:2:5420116
+	at new Promise (<anonymous>)
+	at default_1.executeTask (/managed-content/globals/pnpm/5/.pnpm/@sap+generator-fiori@1.13.5/node_modules/@sap/generator-fiori/generators/commonlibs/index.js:2:5419673)
+	at p.add.once (/managed-content/globals/pnpm/5/.pnpm/@sap+generator-fiori@1.13.5/node_modules/@sap/generator-fiori/generators/commonlibs/index.js:2:5419549)
+	at Immediate.<anonymous> (/extbin/local/openvscode-server/extensions/yeoman-ui-1.16.3/dist/extension.js:2:2984652)
+	at process.processImmediate (node:internal/timers:476:21)
+2024-06-03 11:39:31.393 [error] Request timed out

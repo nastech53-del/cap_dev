@@ -1,0 +1,10 @@
+GitLens v16.2.1 activating in SAP Business Application Studio (1.105.1) on the web; language='en', logLevel='warn', defaultDateLocale='null' (8ede3143-476e-4f12-861f-9a9e92476c03|b3eb52bd-a29e-4080-81b9-f410a2c08a7b1769621329050)
+To enable debug logging, set `"gitlens.outputLevel": "debug"` or run "GitLens: Enable Debug Logging" from the Command Palette
+[2026-01-28 17:29:18.506] [GIT          ] [/] git rev-parse --show-toplevel • Command failed: /usr/bin/git -c core.quotepath=false -c color.ui=false rev-parse --show-toplevel • not a git repository (or any of the parent directories): .git [11ms]
+
+[2026-01-28 17:29:18.519]  — FAILED
+Error: EACCES: permission denied, scandir '/root'
+[2026-01-28 17:29:20.256] [GIT          ] [/] git rev-parse --show-toplevel • Command failed: /usr/bin/git -c core.quotepath=false -c color.ui=false rev-parse --show-toplevel • not a git repository (or any of the parent directories): .git [14ms]
+
+[2026-01-28 17:29:20.300]  — FAILED
+Error: EACCES: permission denied, scandir '/root'

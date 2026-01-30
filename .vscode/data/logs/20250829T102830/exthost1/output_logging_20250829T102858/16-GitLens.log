@@ -1,0 +1,2 @@
+GitLens v16.2.1 activating in SAP Business Application Studio (1.101.2) on the web; language='en', logLevel='warn', defaultDateLocale='null' (6688be43-43e3-426a-bd49-c30ba16ec829|c28387cf-099d-4a70-b7ad-e2acac391f8d1756463334727)
+To enable debug logging, set `"gitlens.outputLevel": "debug"` or run "GitLens: Enable Debug Logging" from the Command Palette

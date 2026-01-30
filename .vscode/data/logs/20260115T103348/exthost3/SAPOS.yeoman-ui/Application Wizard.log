@@ -1,0 +1,19 @@
+{
+  "label": "Application Wizard.AbstractWebviewPanel.@sap/fiori:app.@sap/generator-fiori",
+  "level": "error",
+  "message": "An error has occurred, please restart the generator. : TypeError: Cannot read properties of undefined (reading 'supportedODataVersion')",
+  "time": "2026-01-15T11:43:22.379Z"
+}
+{
+  "label": "Application Wizard.AbstractWebviewPanel",
+  "level": "error",
+  "message": "@sap/fiori:app generator failed - env.on(error) An error has occurred, please restart the generator. : TypeError: Cannot read properties of undefined (reading 'supportedODataVersion')",
+  "stack": "Error: env.on(error) An error has occurred, please restart the generator. : TypeError: Cannot read properties of undefined (reading 'supportedODataVersion')\n    at FioriAppGenerator._exitOnError (/extbin/globals/pnpm/5/.pnpm/@sap+generator-fiori@1.20.0/node_modules/@sap/generator-fiori/generators/fiori-app-sub-generator/index.js:1:16726)\n    at FioriAppGenerator.prompting (/extbin/globals/pnpm/5/.pnpm/@sap+generator-fiori@1.20.0/node_modules/@sap/generator-fiori/generators/fiori-app-sub-generator/index.js:1:13277)\n    at Object.<anonymous> (/extbin/globals/pnpm/5/.pnpm/@sap+generator-fiori@1.20.0/node_modules/@sap/generator-fiori/generators/commonlibs/index.js:8:4910879)\n    at /extbin/globals/pnpm/5/.pnpm/@sap+generator-fiori@1.20.0/node_modules/@sap/generator-fiori/generators/commonlibs/index.js:8:3920699\n    at new Promise (<anonymous>)\n    at /extbin/globals/pnpm/5/.pnpm/@sap+generator-fiori@1.20.0/node_modules/@sap/generator-fiori/generators/commonlibs/index.js:8:3920416\n    at /extbin/globals/pnpm/5/.pnpm/@sap+generator-fiori@1.20.0/node_modules/@sap/generator-fiori/generators/commonlibs/index.js:8:4910893\n    at new Promise (<anonymous>)\n    at FioriAppGenerator.executeTask (/extbin/globals/pnpm/5/.pnpm/@sap+generator-fiori@1.20.0/node_modules/@sap/generator-fiori/generators/commonlibs/index.js:8:4910418)\n    at ge.add.once (/extbin/globals/pnpm/5/.pnpm/@sap+generator-fiori@1.20.0/node_modules/@sap/generator-fiori/generators/commonlibs/index.js:8:4910285)\n    at Immediate.<anonymous> (/extbin/local/openvscode-server/extensions/yeoman-ui-1.20.2/dist/extension.js:2:3729676)\n    at processImmediate (node:internal/timers:485:21)",
+  "time": "2026-01-15T11:43:22.383Z"
+}
+{
+  "label": "Application Wizard.AbstractWebviewPanel.@sap/fiori:app.@sap/generator-fiori",
+  "level": "fatal",
+  "message": "An error occurred writing application files. : TypeError [ERR_INVALID_ARG_TYPE]: The \"path\" argument must be of type string. Received undefined",
+  "time": "2026-01-15T11:43:22.547Z"
+}

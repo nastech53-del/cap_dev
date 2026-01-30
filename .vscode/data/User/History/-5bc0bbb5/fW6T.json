@@ -1,0 +1,13 @@
+{
+  "name": "zlearn-manager-emp-list",
+  "version": "1.0.0",
+  "description": "Simple SAP Fiori learning app - Manager Employee Work Schedule",
+  "private": true,
+  "scripts": {
+    "start": "ui5 serve --open index.html",
+    "build": "ui5 build --clean-dest"
+  },
+  "devDependencies": {
+    "@ui5/cli": "^3.0.0"
+  }
+}

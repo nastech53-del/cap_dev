@@ -1,0 +1,4 @@
+2026-01-15 11:23:21.478 [error] Incomplete manifest definition: no routing defined { location: { path: 'webapp/manifest.json', range: [ 'sap.ui5' ] } }
+2026-01-15 11:23:21.578 [error] Incomplete manifest definition: no routing defined { location: { path: 'webapp/manifest.json', range: [ 'sap.ui5' ] } }
+2026-01-15 11:23:21.804 [error] Failed to update the webapp folder from the config file. Error:  'EntryNotFound (FileSystemError): ftfs:/home/user/projects/project1/src/.schemas/CustomPage.json'
+2026-01-15 11:24:25.541 [error] Incomplete manifest definition: no routing defined { location: { path: 'webapp/manifest.json', range: [ 'sap.ui5' ] } }

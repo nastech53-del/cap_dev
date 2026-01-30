@@ -1,0 +1,702 @@
+2026-01-28 17:28:33.243 [error] PendingMigrationError: navigator is now a global in nodejs, please see https://aka.ms/vscode-extensions/navigator for additional info on this error.
+    at get (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:393:6611)
+    at node_modules/@sap/bas-sdk/node_modules/axios/dist/node/axios.cjs (/extbin/local/openvscode-server/extensions/vscode-bas-extension/dist/extension.js:34625:22)
+    at __require (/extbin/local/openvscode-server/extensions/vscode-bas-extension/dist/extension.js:17:50)
+    at node_modules/@sap/bas-sdk/dist/src/apis/get-destinations.js (/extbin/local/openvscode-server/extensions/vscode-bas-extension/dist/extension.js:37318:36)
+    at __require (/extbin/local/openvscode-server/extensions/vscode-bas-extension/dist/extension.js:17:50)
+    at node_modules/@sap/bas-sdk/dist/src/index.js (/extbin/local/openvscode-server/extensions/vscode-bas-extension/dist/extension.js:43219:41)
+    at __require (/extbin/local/openvscode-server/extensions/vscode-bas-extension/dist/extension.js:17:50)
+    at out/src/dev-space-service.js (/extbin/local/openvscode-server/extensions/vscode-bas-extension/dist/extension.js:43301:21)
+    at __require (/extbin/local/openvscode-server/extensions/vscode-bas-extension/dist/extension.js:17:50)
+    at out/src/extension.js (/extbin/local/openvscode-server/extensions/vscode-bas-extension/dist/extension.js:143790:31)
+    at __require (/extbin/local/openvscode-server/extensions/vscode-bas-extension/dist/extension.js:17:50)
+    at Object.<anonymous> (/extbin/local/openvscode-server/extensions/vscode-bas-extension/dist/extension.js:143976:18)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function.<anonymous> (node:internal/modules/cjs/loader:1263:12)
+    at e._load (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:393:5984)
+    at t._load (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:211:22649)
+    at r._load (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:203:26718)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.require (node:internal/modules/cjs/loader:1463:12)
+    at require (node:internal/modules/helpers:147:16)
+    at xZ.Cb (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:242:1253)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-01-28 17:28:33.255 [error] PendingMigrationError: navigator is now a global in nodejs, please see https://aka.ms/vscode-extensions/navigator for additional info on this error.
+    at get (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:393:6611)
+    at node_modules/axios/dist/node/axios.cjs (/extbin/local/openvscode-server/extensions/vscode-bas-extension/dist/extension.js:45372:22)
+    at __require (/extbin/local/openvscode-server/extensions/vscode-bas-extension/dist/extension.js:17:50)
+    at out/src/test-destination-command.js (/extbin/local/openvscode-server/extensions/vscode-bas-extension/dist/extension.js:47966:19)
+    at __require (/extbin/local/openvscode-server/extensions/vscode-bas-extension/dist/extension.js:17:50)
+    at out/src/extension.js (/extbin/local/openvscode-server/extensions/vscode-bas-extension/dist/extension.js:143791:38)
+    at __require (/extbin/local/openvscode-server/extensions/vscode-bas-extension/dist/extension.js:17:50)
+    at Object.<anonymous> (/extbin/local/openvscode-server/extensions/vscode-bas-extension/dist/extension.js:143976:18)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function.<anonymous> (node:internal/modules/cjs/loader:1263:12)
+    at e._load (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:393:5984)
+    at t._load (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:211:22649)
+    at r._load (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:203:26718)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.require (node:internal/modules/cjs/loader:1463:12)
+    at require (node:internal/modules/helpers:147:16)
+    at xZ.Cb (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:242:1253)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-01-28 17:28:33.289 [error] PendingMigrationError: navigator is now a global in nodejs, please see https://aka.ms/vscode-extensions/navigator for additional info on this error.
+    at get (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:393:6611)
+    at node_modules/simple-ext-installer/node_modules/axios/dist/node/axios.cjs (/extbin/local/openvscode-server/extensions/vscode-bas-extension/dist/extension.js:80674:22)
+    at __require (/extbin/local/openvscode-server/extensions/vscode-bas-extension/dist/extension.js:17:50)
+    at node_modules/simple-ext-installer/lib/utils.js (/extbin/local/openvscode-server/extensions/vscode-bas-extension/dist/extension.js:83242:36)
+    at __require (/extbin/local/openvscode-server/extensions/vscode-bas-extension/dist/extension.js:17:50)
+    at node_modules/simple-ext-installer/lib/legacy-script-index.js (/extbin/local/openvscode-server/extensions/vscode-bas-extension/dist/extension.js:89233:19)
+    at __require (/extbin/local/openvscode-server/extensions/vscode-bas-extension/dist/extension.js:17:50)
+    at node_modules/simple-ext-installer/lib/api.js (/extbin/local/openvscode-server/extensions/vscode-bas-extension/dist/extension.js:99068:33)
+    at __require (/extbin/local/openvscode-server/extensions/vscode-bas-extension/dist/extension.js:17:50)
+    at out/src/handle-non-sap-extensions.js (/extbin/local/openvscode-server/extensions/vscode-bas-extension/dist/extension.js:99129:34)
+    at __require (/extbin/local/openvscode-server/extensions/vscode-bas-extension/dist/extension.js:17:50)
+    at out/src/extension.js (/extbin/local/openvscode-server/extensions/vscode-bas-extension/dist/extension.js:143794:39)
+    at __require (/extbin/local/openvscode-server/extensions/vscode-bas-extension/dist/extension.js:17:50)
+    at Object.<anonymous> (/extbin/local/openvscode-server/extensions/vscode-bas-extension/dist/extension.js:143976:18)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function.<anonymous> (node:internal/modules/cjs/loader:1263:12)
+    at e._load (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:393:5984)
+    at t._load (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:211:22649)
+    at r._load (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:203:26718)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.require (node:internal/modules/cjs/loader:1463:12)
+    at require (node:internal/modules/helpers:147:16)
+    at xZ.Cb (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:242:1253)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-01-28 17:28:33.325 [error] PendingMigrationError: navigator is now a global in nodejs, please see https://aka.ms/vscode-extensions/navigator for additional info on this error.
+    at get (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:393:6611)
+    at node_modules/@azure/core-util/dist/commonjs/checkEnvironment.js (/extbin/local/openvscode-server/extensions/vscode-bas-extension/dist/extension.js:137275:5)
+    at __require (/extbin/local/openvscode-server/extensions/vscode-bas-extension/dist/extension.js:17:50)
+    at node_modules/@azure/core-util/dist/commonjs/index.js (/extbin/local/openvscode-server/extensions/vscode-bas-extension/dist/extension.js:137349:33)
+    at __require (/extbin/local/openvscode-server/extensions/vscode-bas-extension/dist/extension.js:17:50)
+    at node_modules/@azure/core-rest-pipeline/dist/index.js (/extbin/local/openvscode-server/extensions/vscode-bas-extension/dist/extension.js:138690:20)
+    at __require (/extbin/local/openvscode-server/extensions/vscode-bas-extension/dist/extension.js:17:50)
+    at node_modules/applicationinsights/out/Library/AuthorizationHandler.js (/extbin/local/openvscode-server/extensions/vscode-bas-extension/dist/extension.js:140462:21)
+    at __require (/extbin/local/openvscode-server/extensions/vscode-bas-extension/dist/extension.js:17:50)
+    at node_modules/applicationinsights/out/Library/TelemetryClient.js (/extbin/local/openvscode-server/extensions/vscode-bas-extension/dist/extension.js:142775:32)
+    at __require (/extbin/local/openvscode-server/extensions/vscode-bas-extension/dist/extension.js:17:50)
+    at node_modules/applicationinsights/out/Library/NodeClient.js (/extbin/local/openvscode-server/extensions/vscode-bas-extension/dist/extension.js:142949:27)
+    at __require (/extbin/local/openvscode-server/extensions/vscode-bas-extension/dist/extension.js:17:50)
+    at node_modules/applicationinsights/out/applicationinsights.js (/extbin/local/openvscode-server/extensions/vscode-bas-extension/dist/extension.js:143019:32)
+    at __require (/extbin/local/openvscode-server/extensions/vscode-bas-extension/dist/extension.js:17:50)
+    at node_modules/@sap/swa-for-sapbas-vsx/dist/src/telemetryInit.js (/extbin/local/openvscode-server/extensions/vscode-bas-extension/dist/extension.js:143388:33)
+    at __require (/extbin/local/openvscode-server/extensions/vscode-bas-extension/dist/extension.js:17:50)
+    at node_modules/@sap/swa-for-sapbas-vsx/dist/src/basTelemetryClient.js (/extbin/local/openvscode-server/extensions/vscode-bas-extension/dist/extension.js:143521:27)
+    at __require (/extbin/local/openvscode-server/extensions/vscode-bas-extension/dist/extension.js:17:50)
+    at node_modules/@sap/swa-for-sapbas-vsx/dist/src/index.js (/extbin/local/openvscode-server/extensions/vscode-bas-extension/dist/extension.js:143605:32)
+    at __require (/extbin/local/openvscode-server/extensions/vscode-bas-extension/dist/extension.js:17:50)
+    at out/src/usage-report/usage-analytics-wrapper.js (/extbin/local/openvscode-server/extensions/vscode-bas-extension/dist/extension.js:143635:32)
+    at __require (/extbin/local/openvscode-server/extensions/vscode-bas-extension/dist/extension.js:17:50)
+    at out/src/extension.js (/extbin/local/openvscode-server/extensions/vscode-bas-extension/dist/extension.js:143802:37)
+    at __require (/extbin/local/openvscode-server/extensions/vscode-bas-extension/dist/extension.js:17:50)
+    at Object.<anonymous> (/extbin/local/openvscode-server/extensions/vscode-bas-extension/dist/extension.js:143976:18)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function.<anonymous> (node:internal/modules/cjs/loader:1263:12)
+    at e._load (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:393:5984)
+    at t._load (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:211:22649)
+    at r._load (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:203:26718)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at require (node:internal/modules/helpers:147:16)
+    at xZ.Cb (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:242:1253)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-01-28 17:28:33.819 [error] PendingMigrationError: navigator is now a global in nodejs, please see https://aka.ms/vscode-extensions/navigator for additional info on this error.
+    at get (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:393:6611)
+    at 81643 (/extbin/local/openvscode-server/extensions/app-studio-toolkit-2.10.0/dist/extension.js:344209:1)
+    at __webpack_require__ (/extbin/local/openvscode-server/extensions/app-studio-toolkit-2.10.0/dist/extension.js:423844:42)
+    at 80060 (/extbin/local/openvscode-server/extensions/app-studio-toolkit-2.10.0/dist/extension.js:340087:29)
+    at __webpack_require__ (/extbin/local/openvscode-server/extensions/app-studio-toolkit-2.10.0/dist/extension.js:423844:42)
+    at 76088 (/extbin/local/openvscode-server/extensions/app-studio-toolkit-2.10.0/dist/extension.js:321693:21)
+    at __webpack_require__ (/extbin/local/openvscode-server/extensions/app-studio-toolkit-2.10.0/dist/extension.js:423844:42)
+    at 39529 (/extbin/local/openvscode-server/extensions/app-studio-toolkit-2.10.0/dist/extension.js:149655:24)
+    at __webpack_require__ (/extbin/local/openvscode-server/extensions/app-studio-toolkit-2.10.0/dist/extension.js:423844:42)
+    at 50770 (/extbin/local/openvscode-server/extensions/app-studio-toolkit-2.10.0/dist/extension.js:199526:24)
+    at __webpack_require__ (/extbin/local/openvscode-server/extensions/app-studio-toolkit-2.10.0/dist/extension.js:423844:42)
+    at 1110 (/extbin/local/openvscode-server/extensions/app-studio-toolkit-2.10.0/dist/extension.js:3677:38)
+    at __webpack_require__ (/extbin/local/openvscode-server/extensions/app-studio-toolkit-2.10.0/dist/extension.js:423844:42)
+    at 667 (/extbin/local/openvscode-server/extensions/app-studio-toolkit-2.10.0/dist/extension.js:1924:17)
+    at __webpack_require__ (/extbin/local/openvscode-server/extensions/app-studio-toolkit-2.10.0/dist/extension.js:423844:42)
+    at 76458 (/extbin/local/openvscode-server/extensions/app-studio-toolkit-2.10.0/dist/extension.js:324761:28)
+    at __webpack_require__ (/extbin/local/openvscode-server/extensions/app-studio-toolkit-2.10.0/dist/extension.js:423844:42)
+    at 3807 (/extbin/local/openvscode-server/extensions/app-studio-toolkit-2.10.0/dist/extension.js:12410:23)
+    at __webpack_require__ (/extbin/local/openvscode-server/extensions/app-studio-toolkit-2.10.0/dist/extension.js:423844:42)
+    at 18373 (/extbin/local/openvscode-server/extensions/app-studio-toolkit-2.10.0/dist/extension.js:61855:27)
+    at __webpack_require__ (/extbin/local/openvscode-server/extensions/app-studio-toolkit-2.10.0/dist/extension.js:423844:42)
+    at 83022 (/extbin/local/openvscode-server/extensions/app-studio-toolkit-2.10.0/dist/extension.js:353848:31)
+    at __webpack_require__ (/extbin/local/openvscode-server/extensions/app-studio-toolkit-2.10.0/dist/extension.js:423844:42)
+    at 2801 (/extbin/local/openvscode-server/extensions/app-studio-toolkit-2.10.0/dist/extension.js:8960:25)
+    at __webpack_require__ (/extbin/local/openvscode-server/extensions/app-studio-toolkit-2.10.0/dist/extension.js:423844:42)
+    at 82638 (/extbin/local/openvscode-server/extensions/app-studio-toolkit-2.10.0/dist/extension.js:352364:30)
+    at __webpack_require__ (/extbin/local/openvscode-server/extensions/app-studio-toolkit-2.10.0/dist/extension.js:423844:42)
+    at 88457 (/extbin/local/openvscode-server/extensions/app-studio-toolkit-2.10.0/dist/extension.js:379364:28)
+    at __webpack_require__ (/extbin/local/openvscode-server/extensions/app-studio-toolkit-2.10.0/dist/extension.js:423844:42)
+    at 78490 (/extbin/local/openvscode-server/extensions/app-studio-toolkit-2.10.0/dist/extension.js:330188:24)
+    at __webpack_require__ (/extbin/local/openvscode-server/extensions/app-studio-toolkit-2.10.0/dist/extension.js:423844:42)
+    at /extbin/local/openvscode-server/extensions/app-studio-toolkit-2.10.0/dist/extension.js:423911:37
+    at Object.<anonymous> (/extbin/local/openvscode-server/extensions/app-studio-toolkit-2.10.0/dist/extension.js:423914:12)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function.<anonymous> (node:internal/modules/cjs/loader:1263:12)
+    at e._load (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:393:5984)
+    at t._load (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:211:22649)
+    at r._load (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:203:26718)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Module.patchedRequire [as require] (/extbin/local/openvscode-server/extensions/vscode-bas-extension/dist/extension.js:112504:46)
+    at require (node:internal/modules/helpers:147:16)
+    at xZ.Cb (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:242:1253)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-01-28 17:28:33.827 [error] PendingMigrationError: navigator is now a global in nodejs, please see https://aka.ms/vscode-extensions/navigator for additional info on this error.
+    at get (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:393:6611)
+    at 78549 (/extbin/local/openvscode-server/extensions/app-studio-toolkit-2.10.0/dist/extension.js:331904:20)
+    at __webpack_require__ (/extbin/local/openvscode-server/extensions/app-studio-toolkit-2.10.0/dist/extension.js:423844:42)
+    at 82505 (/extbin/local/openvscode-server/extensions/app-studio-toolkit-2.10.0/dist/extension.js:350103:33)
+    at __webpack_require__ (/extbin/local/openvscode-server/extensions/app-studio-toolkit-2.10.0/dist/extension.js:423844:42)
+    at 1289 (/extbin/local/openvscode-server/extensions/app-studio-toolkit-2.10.0/dist/extension.js:3927:38)
+    at __webpack_require__ (/extbin/local/openvscode-server/extensions/app-studio-toolkit-2.10.0/dist/extension.js:423844:42)
+    at 72650 (/extbin/local/openvscode-server/extensions/app-studio-toolkit-2.10.0/dist/extension.js:308931:19)
+    at __webpack_require__ (/extbin/local/openvscode-server/extensions/app-studio-toolkit-2.10.0/dist/extension.js:423844:42)
+    at 2801 (/extbin/local/openvscode-server/extensions/app-studio-toolkit-2.10.0/dist/extension.js:8961:17)
+    at __webpack_require__ (/extbin/local/openvscode-server/extensions/app-studio-toolkit-2.10.0/dist/extension.js:423844:42)
+    at 82638 (/extbin/local/openvscode-server/extensions/app-studio-toolkit-2.10.0/dist/extension.js:352364:30)
+    at __webpack_require__ (/extbin/local/openvscode-server/extensions/app-studio-toolkit-2.10.0/dist/extension.js:423844:42)
+    at 88457 (/extbin/local/openvscode-server/extensions/app-studio-toolkit-2.10.0/dist/extension.js:379364:28)
+    at __webpack_require__ (/extbin/local/openvscode-server/extensions/app-studio-toolkit-2.10.0/dist/extension.js:423844:42)
+    at 78490 (/extbin/local/openvscode-server/extensions/app-studio-toolkit-2.10.0/dist/extension.js:330188:24)
+    at __webpack_require__ (/extbin/local/openvscode-server/extensions/app-studio-toolkit-2.10.0/dist/extension.js:423844:42)
+    at /extbin/local/openvscode-server/extensions/app-studio-toolkit-2.10.0/dist/extension.js:423911:37
+    at Object.<anonymous> (/extbin/local/openvscode-server/extensions/app-studio-toolkit-2.10.0/dist/extension.js:423914:12)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function.<anonymous> (node:internal/modules/cjs/loader:1263:12)
+    at e._load (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:393:5984)
+    at t._load (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:211:22649)
+    at r._load (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:203:26718)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Module.patchedRequire [as require] (/extbin/local/openvscode-server/extensions/vscode-bas-extension/dist/extension.js:112504:46)
+    at require (node:internal/modules/helpers:147:16)
+    at xZ.Cb (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:242:1253)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-01-28 17:28:34.317 [error] PendingMigrationError: navigator is now a global in nodejs, please see https://aka.ms/vscode-extensions/navigator for additional info on this error.
+    at get (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:393:6611)
+    at /extbin/local/openvscode-server/extensions/sap-ux-application-modeler-extension-1.20.1/dist/extension-min.js:72:21307
+    at /extbin/local/openvscode-server/extensions/sap-ux-application-modeler-extension-1.20.1/dist/extension-min.js:1:441
+    at /extbin/local/openvscode-server/extensions/sap-ux-application-modeler-extension-1.20.1/dist/extension-min.js:115:13725
+    at /extbin/local/openvscode-server/extensions/sap-ux-application-modeler-extension-1.20.1/dist/extension-min.js:1:441
+    at /extbin/local/openvscode-server/extensions/sap-ux-application-modeler-extension-1.20.1/dist/extension-min.js:115:21536
+    at /extbin/local/openvscode-server/extensions/sap-ux-application-modeler-extension-1.20.1/dist/extension-min.js:1:441
+    at /extbin/local/openvscode-server/extensions/sap-ux-application-modeler-extension-1.20.1/dist/extension-min.js:317:47453
+    at /extbin/local/openvscode-server/extensions/sap-ux-application-modeler-extension-1.20.1/dist/extension-min.js:1:441
+    at /extbin/local/openvscode-server/extensions/sap-ux-application-modeler-extension-1.20.1/dist/extension-min.js:317:57713
+    at /extbin/local/openvscode-server/extensions/sap-ux-application-modeler-extension-1.20.1/dist/extension-min.js:1:441
+    at /extbin/local/openvscode-server/extensions/sap-ux-application-modeler-extension-1.20.1/dist/extension-min.js:317:58138
+    at /extbin/local/openvscode-server/extensions/sap-ux-application-modeler-extension-1.20.1/dist/extension-min.js:1:441
+    at /extbin/local/openvscode-server/extensions/sap-ux-application-modeler-extension-1.20.1/dist/extension-min.js:936:6772
+    at /extbin/local/openvscode-server/extensions/sap-ux-application-modeler-extension-1.20.1/dist/extension-min.js:1:441
+    at /extbin/local/openvscode-server/extensions/sap-ux-application-modeler-extension-1.20.1/dist/extension-min.js:937:14929
+    at /extbin/local/openvscode-server/extensions/sap-ux-application-modeler-extension-1.20.1/dist/extension-min.js:1:441
+    at Object.<anonymous> (/extbin/local/openvscode-server/extensions/sap-ux-application-modeler-extension-1.20.1/dist/extension-min.js:3902:20840)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function.<anonymous> (node:internal/modules/cjs/loader:1263:12)
+    at e._load (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:393:5984)
+    at t._load (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:211:22649)
+    at r._load (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:203:26718)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Module.patchedRequire [as require] (/extbin/local/openvscode-server/extensions/vscode-bas-extension/dist/extension.js:112504:46)
+    at require (node:internal/modules/helpers:147:16)
+    at xZ.Cb (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:242:1253)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-01-28 17:28:34.411 [error] PendingMigrationError: navigator is now a global in nodejs, please see https://aka.ms/vscode-extensions/navigator for additional info on this error.
+    at get (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:393:6611)
+    at /extbin/local/openvscode-server/extensions/sap-ux-application-modeler-extension-1.20.1/dist/extension-min.js:1005:45405
+    at /extbin/local/openvscode-server/extensions/sap-ux-application-modeler-extension-1.20.1/dist/extension-min.js:1:441
+    at /extbin/local/openvscode-server/extensions/sap-ux-application-modeler-extension-1.20.1/dist/extension-min.js:1005:49237
+    at /extbin/local/openvscode-server/extensions/sap-ux-application-modeler-extension-1.20.1/dist/extension-min.js:1:441
+    at /extbin/local/openvscode-server/extensions/sap-ux-application-modeler-extension-1.20.1/dist/extension-min.js:1005:53813
+    at /extbin/local/openvscode-server/extensions/sap-ux-application-modeler-extension-1.20.1/dist/extension-min.js:1:441
+    at /extbin/local/openvscode-server/extensions/sap-ux-application-modeler-extension-1.20.1/dist/extension-min.js:1005:55671
+    at /extbin/local/openvscode-server/extensions/sap-ux-application-modeler-extension-1.20.1/dist/extension-min.js:1:441
+    at /extbin/local/openvscode-server/extensions/sap-ux-application-modeler-extension-1.20.1/dist/extension-min.js:1005:57898
+    at /extbin/local/openvscode-server/extensions/sap-ux-application-modeler-extension-1.20.1/dist/extension-min.js:1:441
+    at /extbin/local/openvscode-server/extensions/sap-ux-application-modeler-extension-1.20.1/dist/extension-min.js:1022:2802
+    at /extbin/local/openvscode-server/extensions/sap-ux-application-modeler-extension-1.20.1/dist/extension-min.js:1:441
+    at /extbin/local/openvscode-server/extensions/sap-ux-application-modeler-extension-1.20.1/dist/extension-min.js:1023:2783
+    at /extbin/local/openvscode-server/extensions/sap-ux-application-modeler-extension-1.20.1/dist/extension-min.js:1:441
+    at /extbin/local/openvscode-server/extensions/sap-ux-application-modeler-extension-1.20.1/dist/extension-min.js:1023:9914
+    at /extbin/local/openvscode-server/extensions/sap-ux-application-modeler-extension-1.20.1/dist/extension-min.js:1:441
+    at /extbin/local/openvscode-server/extensions/sap-ux-application-modeler-extension-1.20.1/dist/extension-min.js:1025:21961
+    at /extbin/local/openvscode-server/extensions/sap-ux-application-modeler-extension-1.20.1/dist/extension-min.js:1:441
+    at /extbin/local/openvscode-server/extensions/sap-ux-application-modeler-extension-1.20.1/dist/extension-min.js:1025:26092
+    at /extbin/local/openvscode-server/extensions/sap-ux-application-modeler-extension-1.20.1/dist/extension-min.js:1:441
+    at /extbin/local/openvscode-server/extensions/sap-ux-application-modeler-extension-1.20.1/dist/extension-min.js:1025:27613
+    at /extbin/local/openvscode-server/extensions/sap-ux-application-modeler-extension-1.20.1/dist/extension-min.js:1:441
+    at /extbin/local/openvscode-server/extensions/sap-ux-application-modeler-extension-1.20.1/dist/extension-min.js:1025:39974
+    at /extbin/local/openvscode-server/extensions/sap-ux-application-modeler-extension-1.20.1/dist/extension-min.js:1:441
+    at /extbin/local/openvscode-server/extensions/sap-ux-application-modeler-extension-1.20.1/dist/extension-min.js:1025:42101
+    at /extbin/local/openvscode-server/extensions/sap-ux-application-modeler-extension-1.20.1/dist/extension-min.js:1:441
+    at /extbin/local/openvscode-server/extensions/sap-ux-application-modeler-extension-1.20.1/dist/extension-min.js:1177:58074
+    at /extbin/local/openvscode-server/extensions/sap-ux-application-modeler-extension-1.20.1/dist/extension-min.js:1:441
+    at /extbin/local/openvscode-server/extensions/sap-ux-application-modeler-extension-1.20.1/dist/extension-min.js:1177:58375
+    at /extbin/local/openvscode-server/extensions/sap-ux-application-modeler-extension-1.20.1/dist/extension-min.js:1:441
+    at /extbin/local/openvscode-server/extensions/sap-ux-application-modeler-extension-1.20.1/dist/extension-min.js:1177:67513
+    at /extbin/local/openvscode-server/extensions/sap-ux-application-modeler-extension-1.20.1/dist/extension-min.js:1:441
+    at Object.<anonymous> (/extbin/local/openvscode-server/extensions/sap-ux-application-modeler-extension-1.20.1/dist/extension-min.js:3902:20866)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function.<anonymous> (node:internal/modules/cjs/loader:1263:12)
+    at e._load (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:393:5984)
+    at t._load (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:211:22649)
+    at r._load (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:203:26718)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Module.patchedRequire [as require] (/extbin/local/openvscode-server/extensions/vscode-bas-extension/dist/extension.js:112504:46)
+    at require (node:internal/modules/helpers:147:16)
+    at xZ.Cb (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:242:1253)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-01-28 17:28:34.929 [error] PendingMigrationError: navigator is now a global in nodejs, please see https://aka.ms/vscode-extensions/navigator for additional info on this error.
+    at get (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:393:6611)
+    at Object.<anonymous> (/extbin/local/openvscode-server/extensions/sap-ux-application-modeler-extension-1.20.1/node_modules/axios/dist/node/axios.cjs:1372:20)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function.<anonymous> (node:internal/modules/cjs/loader:1263:12)
+    at e._load (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:393:5984)
+    at t._load (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:211:22649)
+    at r._load (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:203:26718)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Module.patchedRequire [as require] (/extbin/local/openvscode-server/extensions/vscode-bas-extension/dist/extension.js:112504:46)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (/extbin/local/openvscode-server/extensions/sap-ux-application-modeler-extension-1.20.1/node_modules/@sap-ux/axios-extension/dist/base/odata-service.js:4:17)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function.<anonymous> (node:internal/modules/cjs/loader:1263:12)
+    at e._load (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:393:5984)
+    at t._load (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:211:22649)
+    at r._load (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:203:26718)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Module.patchedRequire [as require] (/extbin/local/openvscode-server/extensions/vscode-bas-extension/dist/extension.js:112504:46)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (/extbin/local/openvscode-server/extensions/sap-ux-application-modeler-extension-1.20.1/node_modules/@sap-ux/axios-extension/dist/index.js:20:14)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function.<anonymous> (node:internal/modules/cjs/loader:1263:12)
+    at e._load (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:393:5984)
+    at t._load (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:211:22649)
+    at r._load (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:203:26718)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Module.patchedRequire [as require] (/extbin/local/openvscode-server/extensions/vscode-bas-extension/dist/extension.js:112504:46)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (/extbin/local/openvscode-server/extensions/sap-ux-application-modeler-extension-1.20.1/node_modules/@sap-ux/adp-tooling/dist/abap/client.js:6:27)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function.<anonymous> (node:internal/modules/cjs/loader:1263:12)
+    at e._load (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:393:5984)
+    at t._load (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:211:22649)
+    at r._load (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:203:26718)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Module.patchedRequire [as require] (/extbin/local/openvscode-server/extensions/vscode-bas-extension/dist/extension.js:112504:46)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (/extbin/local/openvscode-server/extensions/sap-ux-application-modeler-extension-1.20.1/node_modules/@sap-ux/adp-tooling/dist/abap/index.js:17:14)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function.<anonymous> (node:internal/modules/cjs/loader:1263:12)
+    at e._load (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:393:5984)
+    at t._load (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:211:22649)
+    at r._load (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:203:26718)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Module.patchedRequire [as require] (/extbin/local/openvscode-server/extensions/vscode-bas-extension/dist/extension.js:112504:46)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (/extbin/local/openvscode-server/extensions/sap-ux-application-modeler-extension-1.20.1/node_modules/@sap-ux/adp-tooling/dist/index.js:21:14)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function.<anonymous> (node:internal/modules/cjs/loader:1263:12)
+    at e._load (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:393:5984)
+    at t._load (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:211:22649)
+    at r._load (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:203:26718)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Module.patchedRequire [as require] (/extbin/local/openvscode-server/extensions/vscode-bas-extension/dist/extension.js:112504:46)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (/extbin/local/openvscode-server/extensions/sap-ux-application-modeler-extension-1.20.1/dist/extension-min.js:3935:31283)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function.<anonymous> (node:internal/modules/cjs/loader:1263:12)
+    at e._load (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:393:5984)
+    at t._load (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:211:22649)
+    at r._load (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:203:26718)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Module.patchedRequire [as require] (/extbin/local/openvscode-server/extensions/vscode-bas-extension/dist/extension.js:112504:46)
+    at require (node:internal/modules/helpers:147:16)
+    at xZ.Cb (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:242:1253)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-01-28 17:28:35.113 [error] PendingMigrationError: navigator is now a global in nodejs, please see https://aka.ms/vscode-extensions/navigator for additional info on this error.
+    at get (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:393:6611)
+    at Object.<anonymous> (/extbin/local/openvscode-server/extensions/sap-ux-application-modeler-extension-1.20.1/dist/extension-min.js:3953:81591)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function.<anonymous> (node:internal/modules/cjs/loader:1263:12)
+    at e._load (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:393:5984)
+    at t._load (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:211:22649)
+    at r._load (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:203:26718)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Module.patchedRequire [as require] (/extbin/local/openvscode-server/extensions/vscode-bas-extension/dist/extension.js:112504:46)
+    at require (node:internal/modules/helpers:147:16)
+    at xZ.Cb (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:242:1253)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-01-28 17:28:35.631 [error] PendingMigrationError: navigator is now a global in nodejs, please see https://aka.ms/vscode-extensions/navigator for additional info on this error.
+    at get (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:393:6611)
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:2385:21281
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:1:393
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:2391:12573
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:1:393
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:2391:20368
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:1:393
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:2392:19947
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:1:393
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:2392:30198
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:1:393
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:2392:30623
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:1:393
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:3011:6757
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:1:393
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:3011:9195
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:1:393
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:3011:33643
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:1:393
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:3011:38182
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:1:393
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:6311:2166
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:1:393
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:6311:4189
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:1:393
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:6312:23126
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:1:393
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:6312:27415
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:1:393
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:6312:28263
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:1:393
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:6312:28897
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:1:393
+    at Object.<anonymous> (/extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:9813:54397)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function.<anonymous> (node:internal/modules/cjs/loader:1263:12)
+    at e._load (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:393:5984)
+    at t._load (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:211:22649)
+    at r._load (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:203:26718)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Module.patchedRequire [as require] (/extbin/local/openvscode-server/extensions/vscode-bas-extension/dist/extension.js:112504:46)
+    at require (node:internal/modules/helpers:147:16)
+    at xZ.Cb (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:242:1253)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-01-28 17:28:35.932 [error] PendingMigrationError: navigator is now a global in nodejs, please see https://aka.ms/vscode-extensions/navigator for additional info on this error.
+    at get (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:393:6611)
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:6334:45393
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:1:393
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:6334:49224
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:1:393
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:6334:53792
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:1:393
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:6334:55650
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:1:393
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:6334:57875
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:1:393
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:6351:2799
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:1:393
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:6352:2775
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:1:393
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:6352:9906
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:1:393
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:6354:21902
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:1:393
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:6354:26022
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:1:393
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:6354:27541
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:1:393
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:6354:39885
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:1:393
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:6354:42000
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:1:393
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:6533:57915
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:1:393
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:6533:58216
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:1:393
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:6533:67320
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:1:393
+    at Object.<anonymous> (/extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:9815:102)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function.<anonymous> (node:internal/modules/cjs/loader:1263:12)
+    at e._load (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:393:5984)
+    at t._load (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:211:22649)
+    at r._load (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:203:26718)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Module.patchedRequire [as require] (/extbin/local/openvscode-server/extensions/vscode-bas-extension/dist/extension.js:112504:46)
+    at require (node:internal/modules/helpers:147:16)
+    at xZ.Cb (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:242:1253)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-01-28 17:28:36.115 [error] PendingMigrationError: navigator is now a global in nodejs, please see https://aka.ms/vscode-extensions/navigator for additional info on this error.
+    at get (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:393:6611)
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:7981:19065
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:1:393
+    at rSr.exports (/extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:8156:214)
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:8159:11644
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:1:393
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:8163:805
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:1:393
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:8185:693
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:1:393
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:8253:3176
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:1:393
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:8254:2696
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:1:393
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:8354:8468
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:1:393
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:8355:294
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:1:393
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:9807:10753
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:1:393
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:9807:12075
+    at /extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:1:393
+    at Object.<anonymous> (/extbin/local/openvscode-server/extensions/sap-ux-help-extension-1.20.1/dist/extension-min.js:9842:3319)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function.<anonymous> (node:internal/modules/cjs/loader:1263:12)
+    at e._load (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:393:5984)
+    at t._load (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:211:22649)
+    at r._load (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:203:26718)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Module.patchedRequire [as require] (/extbin/local/openvscode-server/extensions/vscode-bas-extension/dist/extension.js:112504:46)
+    at require (node:internal/modules/helpers:147:16)
+    at xZ.Cb (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:242:1253)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-01-28 17:28:36.316 [error] PendingMigrationError: navigator is now a global in nodejs, please see https://aka.ms/vscode-extensions/navigator for additional info on this error.
+    at get (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:393:6611)
+    at /extbin/local/openvscode-server/extensions/sap-ux-service-modeler-extension-1.20.1/dist/extension-min.js:27:45311
+    at /extbin/local/openvscode-server/extensions/sap-ux-service-modeler-extension-1.20.1/dist/extension-min.js:1:406
+    at /extbin/local/openvscode-server/extensions/sap-ux-service-modeler-extension-1.20.1/dist/extension-min.js:27:49131
+    at /extbin/local/openvscode-server/extensions/sap-ux-service-modeler-extension-1.20.1/dist/extension-min.js:1:406
+    at /extbin/local/openvscode-server/extensions/sap-ux-service-modeler-extension-1.20.1/dist/extension-min.js:27:53678
+    at /extbin/local/openvscode-server/extensions/sap-ux-service-modeler-extension-1.20.1/dist/extension-min.js:1:406
+    at /extbin/local/openvscode-server/extensions/sap-ux-service-modeler-extension-1.20.1/dist/extension-min.js:27:55531
+    at /extbin/local/openvscode-server/extensions/sap-ux-service-modeler-extension-1.20.1/dist/extension-min.js:1:406
+    at /extbin/local/openvscode-server/extensions/sap-ux-service-modeler-extension-1.20.1/dist/extension-min.js:27:57751
+    at /extbin/local/openvscode-server/extensions/sap-ux-service-modeler-extension-1.20.1/dist/extension-min.js:1:406
+    at /extbin/local/openvscode-server/extensions/sap-ux-service-modeler-extension-1.20.1/dist/extension-min.js:44:2772
+    at /extbin/local/openvscode-server/extensions/sap-ux-service-modeler-extension-1.20.1/dist/extension-min.js:1:406
+    at /extbin/local/openvscode-server/extensions/sap-ux-service-modeler-extension-1.20.1/dist/extension-min.js:45:2775
+    at /extbin/local/openvscode-server/extensions/sap-ux-service-modeler-extension-1.20.1/dist/extension-min.js:1:406
+    at /extbin/local/openvscode-server/extensions/sap-ux-service-modeler-extension-1.20.1/dist/extension-min.js:45:9896
+    at /extbin/local/openvscode-server/extensions/sap-ux-service-modeler-extension-1.20.1/dist/extension-min.js:1:406
+    at /extbin/local/openvscode-server/extensions/sap-ux-service-modeler-extension-1.20.1/dist/extension-min.js:47:21884
+    at /extbin/local/openvscode-server/extensions/sap-ux-service-modeler-extension-1.20.1/dist/extension-min.js:1:406
+    at /extbin/local/openvscode-server/extensions/sap-ux-service-modeler-extension-1.20.1/dist/extension-min.js:47:25998
+    at /extbin/local/openvscode-server/extensions/sap-ux-service-modeler-extension-1.20.1/dist/extension-min.js:1:406
+    at /extbin/local/openvscode-server/extensions/sap-ux-service-modeler-extension-1.20.1/dist/extension-min.js:47:27508
+    at /extbin/local/openvscode-server/extensions/sap-ux-service-modeler-extension-1.20.1/dist/extension-min.js:1:406
+    at /extbin/local/openvscode-server/extensions/sap-ux-service-modeler-extension-1.20.1/dist/extension-min.js:47:39769
+    at /extbin/local/openvscode-server/extensions/sap-ux-service-modeler-extension-1.20.1/dist/extension-min.js:1:406
+    at /extbin/local/openvscode-server/extensions/sap-ux-service-modeler-extension-1.20.1/dist/extension-min.js:47:41874
+    at /extbin/local/openvscode-server/extensions/sap-ux-service-modeler-extension-1.20.1/dist/extension-min.js:1:406
+    at /extbin/local/openvscode-server/extensions/sap-ux-service-modeler-extension-1.20.1/dist/extension-min.js:557:12825
+    at /extbin/local/openvscode-server/extensions/sap-ux-service-modeler-extension-1.20.1/dist/extension-min.js:1:406
+    at /extbin/local/openvscode-server/extensions/sap-ux-service-modeler-extension-1.20.1/dist/extension-min.js:557:13123
+    at /extbin/local/openvscode-server/extensions/sap-ux-service-modeler-extension-1.20.1/dist/extension-min.js:1:406
+    at /extbin/local/openvscode-server/extensions/sap-ux-service-modeler-extension-1.20.1/dist/extension-min.js:557:22166
+    at /extbin/local/openvscode-server/extensions/sap-ux-service-modeler-extension-1.20.1/dist/extension-min.js:1:406
+    at Object.<anonymous> (/extbin/local/openvscode-server/extensions/sap-ux-service-modeler-extension-1.20.1/dist/extension-min.js:2417:80232)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function.<anonymous> (node:internal/modules/cjs/loader:1263:12)
+    at e._load (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:393:5984)
+    at t._load (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:211:22649)
+    at r._load (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:203:26718)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Module.patchedRequire [as require] (/extbin/local/openvscode-server/extensions/vscode-bas-extension/dist/extension.js:112504:46)
+    at require (node:internal/modules/helpers:147:16)
+    at xZ.Cb (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:242:1253)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-01-28 17:28:36.341 [error] PendingMigrationError: navigator is now a global in nodejs, please see https://aka.ms/vscode-extensions/navigator for additional info on this error.
+    at get (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:393:6611)
+    at /extbin/local/openvscode-server/extensions/sap-ux-service-modeler-extension-1.20.1/dist/extension-min.js:68:27142
+    at /extbin/local/openvscode-server/extensions/sap-ux-service-modeler-extension-1.20.1/dist/extension-min.js:1:406
+    at /extbin/local/openvscode-server/extensions/sap-ux-service-modeler-extension-1.20.1/dist/extension-min.js:74:11877
+    at /extbin/local/openvscode-server/extensions/sap-ux-service-modeler-extension-1.20.1/dist/extension-min.js:1:406
+    at /extbin/local/openvscode-server/extensions/sap-ux-service-modeler-extension-1.20.1/dist/extension-min.js:87:20806
+    at /extbin/local/openvscode-server/extensions/sap-ux-service-modeler-extension-1.20.1/dist/extension-min.js:1:406
+    at /extbin/local/openvscode-server/extensions/sap-ux-service-modeler-extension-1.20.1/dist/extension-min.js:101:14109
+    at /extbin/local/openvscode-server/extensions/sap-ux-service-modeler-extension-1.20.1/dist/extension-min.js:1:406
+    at /extbin/local/openvscode-server/extensions/sap-ux-service-modeler-extension-1.20.1/dist/extension-min.js:101:18596
+    at /extbin/local/openvscode-server/extensions/sap-ux-service-modeler-extension-1.20.1/dist/extension-min.js:1:406
+    at /extbin/local/openvscode-server/extensions/sap-ux-service-modeler-extension-1.20.1/dist/extension-min.js:518:19373
+    at /extbin/local/openvscode-server/extensions/sap-ux-service-modeler-extension-1.20.1/dist/extension-min.js:1:406
+    at /extbin/local/openvscode-server/extensions/sap-ux-service-modeler-extension-1.20.1/dist/extension-min.js:557:12843
+    at /extbin/local/openvscode-server/extensions/sap-ux-service-modeler-extension-1.20.1/dist/extension-min.js:1:406
+    at /extbin/local/openvscode-server/extensions/sap-ux-service-modeler-extension-1.20.1/dist/extension-min.js:557:13123
+    at /extbin/local/openvscode-server/extensions/sap-ux-service-modeler-extension-1.20.1/dist/extension-min.js:1:406
+    at /extbin/local/openvscode-server/extensions/sap-ux-service-modeler-extension-1.20.1/dist/extension-min.js:557:22166
+    at /extbin/local/openvscode-server/extensions/sap-ux-service-modeler-extension-1.20.1/dist/extension-min.js:1:406
+    at Object.<anonymous> (/extbin/local/openvscode-server/extensions/sap-ux-service-modeler-extension-1.20.1/dist/extension-min.js:2417:80232)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function.<anonymous> (node:internal/modules/cjs/loader:1263:12)
+    at e._load (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:393:5984)
+    at t._load (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:211:22649)
+    at r._load (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:203:26718)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Module.patchedRequire [as require] (/extbin/local/openvscode-server/extensions/vscode-bas-extension/dist/extension.js:112504:46)
+    at require (node:internal/modules/helpers:147:16)
+    at xZ.Cb (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:242:1253)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-01-28 17:28:36.763 [error] PendingMigrationError: navigator is now a global in nodejs, please see https://aka.ms/vscode-extensions/navigator for additional info on this error.
+    at get (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:393:6611)
+    at Object.<anonymous> (/extbin/local/openvscode-server/extensions/uicard-dk-1.14.20260113/node_modules/axios/dist/node/axios.cjs:1372:20)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function.<anonymous> (node:internal/modules/cjs/loader:1263:12)
+    at e._load (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:393:5984)
+    at t._load (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:211:22649)
+    at r._load (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:203:26718)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Module.patchedRequire [as require] (/extbin/local/openvscode-server/extensions/vscode-bas-extension/dist/extension.js:112504:46)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (/extbin/local/openvscode-server/extensions/uicard-dk-1.14.20260113/out/common/cardHelper.js:17:17)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function.<anonymous> (node:internal/modules/cjs/loader:1263:12)
+    at e._load (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:393:5984)
+    at t._load (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:211:22649)
+    at r._load (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:203:26718)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Module.patchedRequire [as require] (/extbin/local/openvscode-server/extensions/vscode-bas-extension/dist/extension.js:112504:46)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (/extbin/local/openvscode-server/extensions/uicard-dk-1.14.20260113/out/base/scdk.js:15:22)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function.<anonymous> (node:internal/modules/cjs/loader:1263:12)
+    at e._load (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:393:5984)
+    at t._load (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:211:22649)
+    at r._load (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:203:26718)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Module.patchedRequire [as require] (/extbin/local/openvscode-server/extensions/vscode-bas-extension/dist/extension.js:112504:46)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (/extbin/local/openvscode-server/extensions/uicard-dk-1.14.20260113/out/extension.js:16:16)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function.<anonymous> (node:internal/modules/cjs/loader:1263:12)
+    at e._load (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:393:5984)
+    at t._load (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:211:22649)
+    at r._load (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:203:26718)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Module.patchedRequire [as require] (/extbin/local/openvscode-server/extensions/vscode-bas-extension/dist/extension.js:112504:46)
+    at require (node:internal/modules/helpers:147:16)
+    at xZ.Cb (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:242:1253)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-01-28 17:28:43.545 [error] Error: chatParticipant must be declared in package.json: claude-code
+    at A_t.$registerAgent (https://theia-workspaces-ws-qfz56.ap11.applicationstudio.cloud.sap/oss-d4e45d4daf58f74fc7299d201a9cf691da3623f8/static/out/vs/code/browser/workbench/workbench.js:509:5906)
+2026-01-28 17:28:49.872 [error] An error occurred when disposing the subscriptions for extension 'eamodio.gitlens':
+2026-01-28 17:28:49.881 [error] TypeError: Cannot read properties of undefined (reading 'dispose')
+    at Object.dispose (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:142:122634)
+    at $0.<anonymous> (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:110:24558)
+    at $0.dispose (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:110:24654)
+    at Object.dispose (/extbin/local/openvscode-server/extensions/gitlens-16.2.1/dist/gitlens.js:1154:48762)
+    at /extbin/local/openvscode-server/extensions/gitlens-16.2.1/dist/gitlens.js:1425:15117
+    at Array.forEach (<anonymous>)
+    at Object.dispose (/extbin/local/openvscode-server/extensions/gitlens-16.2.1/dist/gitlens.js:1425:15099)
+    at Hi (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:25:746)
+    at k2.b (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:118:15119)
+    at k2.dispose (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:25:1227)
+    at xZ.eb (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:118:11992)
+    at file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:118:9947
+    at Array.map (<anonymous>)
+    at xZ.$ (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:118:9935)
+    at xZ.terminate (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:118:10178)
+    at W3.terminate (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:120:914)
+    at Ss (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:393:10410)
+    at ad.value (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:393:8562)
+    at $.C (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:27:2373)
+    at $.fire (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:27:2591)
+    at So.fire (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:29:9458)
+    at ov.A (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:29:12574)
+    at ad.value (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:29:10994)
+    at $.C (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:27:2373)
+    at $.fire (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:27:2591)
+    at Sx.acceptChunk (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:29:7941)
+    at ad.value (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:29:7227)
+    at $.C (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:27:2373)
+    at $.fire (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:27:2591)
+    at AN.z (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:29:21724)

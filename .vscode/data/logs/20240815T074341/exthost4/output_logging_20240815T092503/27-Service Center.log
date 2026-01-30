@@ -1,0 +1,30 @@
+{
+  "label": "service-center",
+  "level": "warn",
+  "message": "Activating the 'vscode-wing-service-center' extension...",
+  "time": "2024-08-15T09:29:14.081Z"
+}
+{
+  "label": "service-center",
+  "level": "warn",
+  "message": "An action has been added for the SAP Fiori project type.",
+  "time": "2024-08-15T09:29:14.090Z"
+}
+{
+  "label": "service-center",
+  "level": "warn",
+  "message": "An action has been added for the SAP Fiori project type.",
+  "time": "2024-08-15T09:29:14.091Z"
+}
+{
+  "label": "service-center",
+  "level": "warn",
+  "message": "The 'vscode-wing-service-center' extension is active.",
+  "time": "2024-08-15T09:29:15.026Z"
+}
+{
+  "label": "service-center",
+  "level": "error",
+  "message": "Could not get v2 and v4 services for 's4_Dev'.",
+  "time": "2024-08-15T09:33:26.280Z"
+}

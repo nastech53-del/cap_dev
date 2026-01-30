@@ -1,0 +1,21 @@
+{
+  "managers": [
+    { "managerId": "M100", "name": "Alice Johnson (Manager)" },
+    { "managerId": "M200", "name": "Bob Smith (Manager)" },
+    { "managerId": "M300", "name": "Carol Davis (Manager)" }
+  ],
+  "employees": [
+    { "employeeId": "E001", "name": "David Wilson", "date": "2026-01-15", "workSchedule": "08:00-16:00", "managerId": "M100" },
+    { "employeeId": "E002", "name": "Emma Brown", "date": "2026-01-15", "workSchedule": "09:00-17:00", "managerId": "M100" },
+    { "employeeId": "E003", "name": "Frank Miller", "date": "2026-01-15", "workSchedule": "07:00-15:00", "managerId": "M100" },
+    { "employeeId": "E004", "name": "Grace Lee", "date": "2026-01-15", "workSchedule": "10:00-18:00", "managerId": "M100" },
+    { "employeeId": "E005", "name": "Henry Taylor", "date": "2026-01-15", "workSchedule": "08:30-16:30", "managerId": "M200" },
+    { "employeeId": "E006", "name": "Ivy Chen", "date": "2026-01-15", "workSchedule": "09:00-17:00", "managerId": "M200" },
+    { "employeeId": "E007", "name": "Jack Martinez", "date": "2026-01-15", "workSchedule": "08:00-16:00", "managerId": "M200" },
+    { "employeeId": "E008", "name": "Katie Anderson", "date": "2026-01-15", "workSchedule": "07:30-15:30", "managerId": "M200" },
+    { "employeeId": "E009", "name": "Leo Garcia", "date": "2026-01-15", "workSchedule": "09:00-17:00", "managerId": "M300" },
+    { "employeeId": "E010", "name": "Mia Thompson", "date": "2026-01-15", "workSchedule": "08:00-16:00", "managerId": "M300" },
+    { "employeeId": "E011", "name": "Noah White", "date": "2026-01-15", "workSchedule": "10:00-18:00", "managerId": "M300" },
+    { "employeeId": "E012", "name": "Olivia Harris", "date": "2026-01-15", "workSchedule": "06:00-14:00", "managerId": "M300" }
+  ]
+}

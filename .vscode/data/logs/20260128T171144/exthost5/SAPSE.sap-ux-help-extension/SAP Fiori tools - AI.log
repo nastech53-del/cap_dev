@@ -1,0 +1,3 @@
+2026-01-28 17:25:29.802 [error] Not in the BAS - Joule environment, or Joule not available [Error: EACCES: permission denied, scandir '/home/lost+found'] {
+  message: "Activating extension 'SAPSE.joule' failed: EACCES: permission denied, scandir '/home/lost+found'."
+}

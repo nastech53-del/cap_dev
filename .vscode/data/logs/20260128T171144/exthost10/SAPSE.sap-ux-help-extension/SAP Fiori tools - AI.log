@@ -1,0 +1,3 @@
+2026-01-28 17:33:57.141 [error] Not in the BAS - Joule environment, or Joule not available [Error: EACCES: permission denied, scandir '/etc/ssl/private'] {
+  message: "Activating extension 'SAPSE.joule' failed: EACCES: permission denied, scandir '/etc/ssl/private'."
+}

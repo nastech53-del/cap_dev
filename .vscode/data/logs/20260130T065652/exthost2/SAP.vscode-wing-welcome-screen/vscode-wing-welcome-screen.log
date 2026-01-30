@@ -1,0 +1,6 @@
+{
+  "label": "vscode-wing-welcome-screen.GitAuthentication",
+  "level": "error",
+  "message": "gitAuthenticationGetFullContext - oauth response error - expired_token",
+  "time": "2026-01-30T07:41:01.275Z"
+}
